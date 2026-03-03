@@ -1,0 +1,12 @@
+import math
+import random
+x = random.randint(1,100)
+Guessed = False
+while not Guessed:
+    guessrn = int(input("guess a number\n"))
+    if guessrn > x:
+        print("guess less\n")
+    elif guessrn < x:
+        print("guess more\n")
+    else:
+        print("you got it\n")
